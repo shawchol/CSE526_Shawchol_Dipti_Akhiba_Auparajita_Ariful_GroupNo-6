@@ -17,10 +17,10 @@
 
 
 # Individual Contributions
-- Dipti Banik: Conceptualization, Data Preprocessing, Algorithm Implementation, Experimentation, Formal Analysis, Validation, Visualization, Literature Review, Methodology Flowchart, Presentation Slides, Writing- Review and Editing, Project Coordination.
+- Dipti Banik: Conceptualization, Data Preprocessing, Algorithm Implementation, Experimentation, Formal Analysis, Validation, Visualization, Literature Review, Methodology Flowchart and Result Writing, Presentation Slides, Writing- Review and Editing, Project Coordination.
 - Akhiba Akter:  Algorithm Implementation,Data Preprocessing,Validation, Experimentation, Formal Analysis, Visualization, Presentation Slides, Review and Editing.
-- Shawchol Ghosh: Experimentation, Software Development,Writing- Review and Editing, Formal Analysis:
-- Auparajita Roy: Data Collection, Methodology and Result Writing.
+- Shawchol Ghosh: Experimentation, Software Development,Writing- Review and Editing,Presentation Slides, Validation,Visualization, Formal Analysis:
+- Auparajita Roy: Dataset Finding, Methodology and Result Writing.
 - Ariful Islam: Experimentation,Formal Analysis.
 
 # Reproducibility
