@@ -10,7 +10,7 @@
 - Ariful Islam - 2026-2-96-023
 # Project Resources
 - Overleaf Project Link: https://www.overleaf.com/project/6b27e7af90926d1e63ff1b55/share#cd587537db6cc7cedba39b774aba8282071a56ac6a056f39
-- GitHub Repository Link: https://github.com/shawchol/CSE526_Shawchol_Dipti_Akhiba_Auparajita_Ariful_GroupNo-6/blob/main/README.md
+- GitHub Repository Link: https://github.com/shawchol/CSE526_Shawchol_Dipti_Akhiba_Auparajita_Ariful_GroupNo-6
 - Dataset Name and Link: DNA Sequence Dataset (Kaggle) – https://www.kaggle.com/datasets/nageshsingh/dna-sequence-dataset
 - Google Drive Project Folder Link: https://drive.google.com/drive/folders/1AUBEZve5D-Rtwv2reVcV-FULM7t04OT1?usp=sharing
 - Related Research Papers Folder Link: https://drive.google.com/drive/folders/1cwD_3ksHnylWfEqbcWhsYG4vwBjDYs9y?usp=drive_link
