@@ -6,7 +6,7 @@
 - Dipti Banik – 2026-2-96-004
 - Akhiba Akhter – 2026-2-96-002
 - Shawchol Chandro Ghosh – 2026-2-96-022
-- Auparajita Roy – 2026-2-96-004
+- Auparajita Roy – 2026-2-96-012
 - Ariful Islam - 2026-2-96-023
 # Project Resources
 - Overleaf Project Link: https://www.overleaf.com/project/6b28fd4b9ab61d4114ec328e
