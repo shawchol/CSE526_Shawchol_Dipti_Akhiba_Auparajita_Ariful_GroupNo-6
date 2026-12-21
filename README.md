@@ -14,6 +14,7 @@
 - Dataset Name and Link: DNA Sequence Dataset (Kaggle) – https://www.kaggle.com/datasets/nageshsingh/dna-sequence-dataset
 - Google Drive Project Folder Link: https://drive.google.com/drive/folders/1AUBEZve5D-Rtwv2reVcV-FULM7t04OT1?usp=sharing
 - Related Research Papers Folder Link: https://drive.google.com/drive/folders/1cwD_3ksHnylWfEqbcWhsYG4vwBjDYs9y?usp=drive_link
+- Apps Link: https://inspiring-gnome-d05a93.netlify.app/?fbclid=IwY2xjawWWQjNleHRuA2FlbQIxMABwZG9mBWJyaWQRMUVmTFdtdXJldGFuRnNsaktzcnRjBmFwcF9pZBAyMjIwMzkxNzg4MjAwODkyAAEfrZlBj3x0SRRbFpZsx56lqArRox5M68bN62X5eTzLHNZzIObMk2p8vPEXNOs_aem_o-35vr8GeKa7uKsED8PZxA
 
 
 # Individual Contributions
