@@ -19,9 +19,10 @@
 # Individual Contributions
 - Dipti Banik: Conceptualization, Data Preprocessing, Algorithm Implementation, Experimentation, Formal Analysis, Validation, Visualization, Literature Review, Methodology Flowchart, Presentation Slides, Writing- Review and Editing, Project Coordination.
 - Akhiba Akter:  Algorithm Implementation,Data Preprocessing,Validation, Experimentation, Formal Analysis, Visualization, Presentation Slides, Review and Editing.
-- Shawchol Ghosh: Experimentation, Software Development,Writing- Review and Editing, Formal Analysis: 
--Auparajita Roy: Data Collection, Methodology and Result Writing.
--Ariful Islam: Experimentation,Formal Analysis.
+- Shawchol Ghosh: Experimentation, Software Development,Writing- Review and Editing, Formal Analysis:
+- Auparajita Roy: Data Collection, Methodology and Result Writing.
+- Ariful Islam: Experimentation,Formal Analysis.
+
 # Reproducibility
 - Required software and libraries: Python 3, Kaggle Notebook, NumPy, pandas, Matplotlib, scikit-learn, imbalanced-learn, XGBoost, TensorFlow/Keras, Biopython, SHAP
 - Installation instructions: `pip install -r requirements.txt`
